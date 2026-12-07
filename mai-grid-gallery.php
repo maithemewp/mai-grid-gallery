@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mai Grid Gallery
  * Description:       A responsive, stylish, and lightweight grid gallery with lightbox support
- * Version:           0.5.0
+ * Version:           0.5.1
  * Requires at least: 6.7
  * Requires PHP:      8.2
  * Author:            BizBudding
@@ -13,7 +13,7 @@
 
 namespace Mai\GridGallery;
 
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) exit;
