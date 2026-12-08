@@ -8,7 +8,6 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 ## Next
 
 - Patch release with the new build and exclusions, when Mike approves it.
-- Decide whether to keep the Jest setup at all: the repo has no JS tests, so `npm run test:unit` exits 1 with "No tests found".
 
 ## Blocked / waiting on
 
@@ -16,7 +15,7 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-grid-gallery`: remaining lines are the held major, the wp-scripts and Jest dev advisories, and the Jest peers flagged as unreferenced.
+- `zsh ~/Plugins/.agents/audit.sh mai-grid-gallery`: remaining lines are the held major and the 10 dev advisories wp-scripts 37 pins.
 - `npm ci && npm run build` leaves `build/` unchanged.
 - `composer install && composer stan` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
@@ -24,6 +23,6 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 ## Gotchas
 
 - Only `@wordpress/icons` is bundled into `build/`; the other `@wordpress/*` packages load from WordPress at runtime, so their versions here only matter for the build.
-- `jest.config.js` supplies the WordPress preset that wp-scripts 37 stopped shipping. `@babel/core` and `jest-environment-jsdom` are peers of that setup even though no file names them.
-- 27 dev-only npm advisories remain: 10 pinned inside wp-scripts 37.3.0 (markdownlint-cli, npm-packlist) and 17 in Jest 30.5's own glob/test-exclude chain. `npm audit fix` only offers downgrades. Production audit is clean.
+- There are no JS unit tests, so there is no Jest setup or `test:unit` script. wp-scripts 37 runs Vitest for `test-unit-js`; if tests are added, follow mai-auth's `test-unit-jest` setup or use Vitest.
+- 10 dev-only npm advisories remain, pinned inside wp-scripts 37.3.0 (markdownlint-cli, npm-packlist). `npm audit fix` only offers downgrades. Production audit is clean.
 - A dev `composer install` writes dev packages into `vendor/composer/installed.json`. Run `composer install --no-dev && composer dump-autoload --no-dev` before committing vendor.
