@@ -1,0 +1,61 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Access to property \$context on an unknown class Mai\\GridGallery\\WP_Block\.$#'
+			identifier: class.notFound
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Access to property \$inner_blocks on an unknown class Mai\\GridGallery\\WP_Block\.$#'
+			identifier: class.notFound
+			count: 4
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Parameter \#1 \$extra_attributes of function get_block_wrapper_attributes expects array\<string, string\>, array\<string, mixed\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Parameter \$block of function Mai\\GridGallery\\render_mai_grid_gallery\(\) has invalid type Mai\\GridGallery\\WP_Block\.$#'
+			identifier: class.notFound
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Parameter \$block of function Mai\\GridGallery\\render_mai_grid_gallery_item\(\) has invalid type Mai\\GridGallery\\WP_Block\.$#'
+			identifier: class.notFound
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Variable \$alt might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Variable \$inner_html might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Variable \$sizes might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Variable \$src might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: mai-grid-gallery.php
+
+		-
+			message: '#^Variable \$srcset might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: mai-grid-gallery.php
