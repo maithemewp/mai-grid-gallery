@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 (12/9/26)
+* Changed: Rebuilt the scripts and styles with `@wordpress/scripts` 37.
+* Changed: [Developers] Plugin updates no longer download development files.
+
 ## 0.5.1 (12/7/26)
 * Changed: Updated the plugin updater to version 6.0.
 
